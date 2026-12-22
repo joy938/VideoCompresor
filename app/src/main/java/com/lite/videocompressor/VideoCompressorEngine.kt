@@ -17,7 +17,7 @@ enum class AudioMode { KEEP, COMPRESS_AAC, MUTE }
 
 data class CompressConfig(
     val useHevc: Boolean = true,
-    val maxHeight: Int = 1080, // 0 = Original
+    val maxHeight: Int = 1080,
     val videoBitrateBps: Int = 2_500_000,
     val audioMode: AudioMode = AudioMode.KEEP
 )
